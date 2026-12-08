@@ -1,0 +1,25 @@
+.shell { min-height: 100vh; display: flex; flex-direction: column; }
+.header { background: #102c45; color: #fff; }
+.headerInner { width: min(1160px, 100%); margin: 0 auto; padding: 22px 28px; display: grid; grid-template-columns: auto minmax(240px, 440px) auto; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: flex; gap: 12px; align-items: center; font-weight: 800; letter-spacing: .055em; font-size: 18px; white-space: nowrap; }
+.brandIcon { background: #1e4b65; color: #ffcf79; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; }
+.brand small { display: block; font-size: 11px; font-weight: 400; color: #b9d1e3; letter-spacing: .02em; margin-top: 3px; }
+.units { display: flex; gap: 2px; padding: 4px; background: #1c405a; border-radius: 12px; }
+.units button { padding: 8px 12px; color: #c7dfef; border: 0; background: transparent; border-radius: 9px; font-weight: 700; }
+.units .unitActive { background: #e8f5ff; color: #163c58; }
+.navBar { border-top: 1px solid #ffffff19; background: #163851; }
+.navInner { width: min(1160px, 100%); margin: 0 auto; display: flex; align-items: stretch; padding: 0 28px; gap: 28px; }
+.navInner > a { color: #bcd2e0; padding: 14px 0 11px; border-bottom: 3px solid transparent; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.navInner > a.active { color: #fff; border-color: #ffc777; }
+.navInner small { display: block; font-weight: 400; font-size: 10px; margin-top: 3px; }
+.location { display: flex; align-items: center; gap: 5px; margin-left: auto; font-size: 13px; color: #c8deed; max-width: 45%; overflow-wrap: anywhere; }
+.main { width: min(1160px, 100%); padding: 26px 28px 40px; margin: 0 auto; flex: 1; }
+.footer { border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px max(28px, calc((100vw - 1104px) / 2)); color: var(--muted); font-size: 12px; }
+.footer a { color: var(--accent); font-weight: 700; }
+@media (max-width: 760px) {
+  .headerInner { grid-template-columns: 1fr auto; padding: 16px; gap: 14px; }
+  .headerInner > form { grid-column: 1 / -1; grid-row: 2; }
+  .navInner { padding: 0 16px; gap: 20px; }
+  .main { padding: 18px 16px 28px; }
+  .footer { padding: 16px; flex-wrap: wrap; }
+}
